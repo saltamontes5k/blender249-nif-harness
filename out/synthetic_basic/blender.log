@@ -1,0 +1,15 @@
+CASE_OK synthetic_basic
+Compiled with Python version 2.6.2.
+Checking for installed Python... got it!
+
+Blender quit
+
+--- stderr ---
+pyffi.toaster:INFO:--- fix_scale ---
+pyffi.toaster:INFO:  scaling by factor 10.000000
+pyffi.toaster:INFO:  ~~~ NiNode [] ~~~
+pyffi.toaster:INFO:    ~~~ NiNode [Scene Root] ~~~
+pyffi.toaster:INFO:      ~~~ NiNode [Bip01] ~~~
+pyffi.toaster:INFO:        ~~~ NiNode [Bip01 Anim] ~~~
+pyffi.toaster:INFO:        ~~~ NiNode [Bip01 Static] ~~~
+niftools.blender.export:WARNING:Sequence 'AttackLeft_HandToHand' is missing required text key(s): hit, a:r. Add them in an 'Anim' text buffer (one 'frame/Value' per line); Oblivion may reject or misplay this animation.

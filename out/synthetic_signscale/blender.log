@@ -1,0 +1,16 @@
+CASE_OK synthetic_signscale
+Compiled with Python version 2.6.2.
+Checking for installed Python... got it!
+
+Blender quit
+
+--- stderr ---
+pyffi.toaster:INFO:--- fix_scale ---
+pyffi.toaster:INFO:  scaling by factor 10.000000
+pyffi.toaster:INFO:  ~~~ NiNode [] ~~~
+pyffi.toaster:INFO:    ~~~ NiNode [Scene Root] ~~~
+pyffi.toaster:INFO:      ~~~ NiNode [Bip01] ~~~
+pyffi.toaster:INFO:        ~~~ NiNode [Bip01 Anim] ~~~
+pyffi.toaster:INFO:        ~~~ NiNode [Bip01 Static] ~~~
+pyffi.toaster:INFO:        ~~~ NiNode [Bip01 Scaled] ~~~
+pyffi.toaster:INFO:        ~~~ NiNode [Bip01 ScaleAnim] ~~~

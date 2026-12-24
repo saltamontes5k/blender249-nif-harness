@@ -1,0 +1,26 @@
+CASE_OK import_merged
+Compiled with Python version 2.6.2.
+Checking for installed Python... got it!
+
+Blender quit
+
+--- stderr ---
+pyffi.toaster:INFO:--- fix_mergeskeletonroots ---
+pyffi.toaster:INFO:--- fix_sendgeometriestobindposition ---
+pyffi.toaster:INFO:--- fix_senddetachedgeometriestonodeposition ---
+pyffi.toaster:INFO:--- fix_sendbonestobindposition ---
+pyffi.toaster:INFO:--- fix_scale ---
+pyffi.toaster:INFO:  scaling by factor 0.100000
+pyffi.toaster:INFO:  ~~~ NiNode [Scene Root] ~~~
+pyffi.toaster:INFO:    ~~~ NiNode [Bip01] ~~~
+pyffi.toaster:INFO:      ~~~ NiTransformController [] ~~~
+pyffi.toaster:INFO:        ~~~ NiTransformInterpolator [] ~~~
+pyffi.toaster:INFO:          ~~~ NiTransformData [] ~~~
+pyffi.toaster:INFO:      ~~~ NiNode [Bip01 Anim] ~~~
+pyffi.toaster:INFO:        ~~~ NiTransformController [] ~~~
+pyffi.toaster:INFO:          ~~~ NiTransformInterpolator [] ~~~
+pyffi.toaster:INFO:            ~~~ NiTransformData [] ~~~
+pyffi.toaster:INFO:      ~~~ NiNode [Bip01 Static] ~~~
+pyffi.toaster:INFO:        ~~~ NiTransformController [] ~~~
+pyffi.toaster:INFO:          ~~~ NiTransformInterpolator [] ~~~
+pyffi.toaster:INFO:            ~~~ NiTransformData [] ~~~
